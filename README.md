@@ -1,16 +1,100 @@
-## Hi there 👋
+# Olá! 👋 Eu sou Marcos David 
 
-<!--
-**marcosdlima17-sketch/marcosdlima17-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação apaixonado por desenvolvimento de software, arquitetura de sistemas e resolução de problemas através da programação.
 
-Here are some ideas to get you started:
+Atualmente estou aprimorando minhas habilidades em *desenvolvimento Full Stack*, estudando boas práticas de programação, estruturas de dados, algoritmos, Git/GitHub e desenvolvimento de aplicações modernas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Meu objetivo é construir projetos que não apenas funcionem, mas que sejam escaláveis, organizados e mantenham um código limpo e de fácil manutenção.
+
+---
+
+## 🚀 Tecnologias que estudo
+
+### 💻 Linguagens
+- C#
+- JavaScript
+- HTML5
+- CSS3
+- SQL
+
+### 🛠️ Ferramentas
+- Git
+- GitHub
+- Visual Studio
+- Visual Studio Code
+
+### 📚 Atualmente aprendendo
+- ASP.NET
+- APIs REST
+- Banco de Dados
+- Arquitetura de Software
+- Desenvolvimento Web
+
+---
+
+# 📂 Projetos em destaque
+
+### 🎮 RPG de Texto
+Meu primeiro grande projeto acadêmico.
+
+Um RPG desenvolvido inicialmente para terminal em C#, posteriormente adaptado para uma versão Web utilizando HTML, CSS e JavaScript.
+
+Principais características:
+
+- Sistema de combate
+- Exploração de mapas
+- Inventário
+- NPCs
+- Missões
+- Progressão do jogador
+
+---
+
+### 🌐 Desenvolvimento Web
+
+Repositórios contendo sites desenvolvidos durante meus estudos, explorando conceitos como:
+
+- Responsividade
+- Layout moderno
+- HTML semântico
+- CSS moderno
+- JavaScript
+
+---
+
+## 📖 O que você encontrará neste GitHub
+
+✔️ Projetos completos
+
+✔️ Estudos de programação
+
+✔️ Exercícios de algoritmos
+
+✔️ Estruturas de Dados
+
+✔️ Desenvolvimento Web
+
+✔️ APIs
+
+✔️ Experimentos e desafios pessoais
+
+---
+
+## 🎯 Objetivos
+
+Busco evoluir constantemente como desenvolvedor, criando projetos que demonstrem:
+
+- Código limpo (Clean Code)
+- Organização
+- Boas práticas
+- Arquitetura de Software
+- Versionamento com Git
+- Aprendizado contínuo
+
+---
+
+## 🤝 Vamos nos conectar!
+
+Sempre aberto para aprender, compartilhar conhecimento e colaborar em novos projetos.
+
+⭐ Obrigado por visitar meu perfil!
